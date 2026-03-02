@@ -1,0 +1,3 @@
+1,Иван Иванов,rob@mail.ru,user
+2,Мия Киа,kia@mail.ru,admin
+3,Рома Джи,ji@mail.ru,user
